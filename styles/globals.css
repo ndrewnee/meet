@@ -65,3 +65,37 @@ h2 a {
 h2 a {
   text-decoration: none;
 }
+
+/* Captions overlay styles */
+.lk-captions-overlay {
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  max-width: 80%;
+  pointer-events: none;
+}
+
+.lk-caption {
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.lk-caption-participant {
+  font-weight: 600;
+  color: #64b5f6;
+  margin-right: 8px;
+  font-size: 0.875rem;
+}
+
+.lk-caption-text {
+  color: #ffffff;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
